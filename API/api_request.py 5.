@@ -1,0 +1,25 @@
+import json
+import urllib.request
+
+# Public REST API URL
+url = "https://jsonplaceholder.typicode.com/posts/1"
+
+print("Connecting to API...")
+
+try:
+    # Send GET request
+    with urllib.request.urlopen(url) as response:
+        data = json.loads(response.read().decode("utf-8"))
+
+    # Display API response
+    print("\nAPI Response:")
+    print(json.dumps(data, indent=4))
+
+    # Save response to JSON file
+    with open("api_response.json", "w") as file:
+        json.dump(data, file, indent=4)
+
+    print("\nAPI response saved successfully!")
+
+except Exception as error:
+    print("Error:", error)
