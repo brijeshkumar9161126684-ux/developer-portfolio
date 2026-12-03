@@ -1,0 +1,40 @@
+LINUX COMMANDS DOCUMENTATION
+
+1. pwd
+Displays the current working directory.
+
+2. ls
+Lists files and directories.
+
+3. whoami
+Displays the current logged-in user.
+
+4. hostname
+Displays the system hostname.
+
+5. uname -a
+Displays complete kernel and system information.
+
+6. date
+Displays the current date and time.
+
+7. df -h
+Displays disk space usage.
+
+8. free -h
+Displays memory usage.
+
+9. lscpu
+Displays CPU information.
+
+10. mkdir
+Creates a new directory.
+
+11. cd
+Changes the current directory.
+
+12. touch
+Creates an empty file.
+
+13. clear
+Clears the terminal screen.
