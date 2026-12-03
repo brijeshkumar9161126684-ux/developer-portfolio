@@ -1,22 +1,20 @@
 LINUX SYSTEM INFORMATION
 
-Operating System: Kali Linux
-Purpose: Linux System Documentation
+Operating System: Ubuntu
+Current Username: Brijesh
 
-Information collected using Linux commands:
+Commands used for system documentation:
 
-1. Operating System Information
-2. Kernel Information
-3. Hostname
-4. Current User
-5. System Architecture
-6. Disk Usage
-7. Memory Usage
+1. pwd
+2. uname -a
+3. cat /etc/os-release
+4. whoami
+5. hostname
+6. lscpu
+7. df -h
+8. free -h
+9. date
 
-Commands used:
-uname -a
-hostname
-whoami
-lscpu
-df -h
-free -h
+Purpose:
+To understand Linux system information,
+hardware details, memory usage and disk usage.
