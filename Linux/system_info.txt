@@ -1,0 +1,22 @@
+LINUX SYSTEM INFORMATION
+
+Operating System: Kali Linux
+Purpose: Linux System Documentation
+
+Information collected using Linux commands:
+
+1. Operating System Information
+2. Kernel Information
+3. Hostname
+4. Current User
+5. System Architecture
+6. Disk Usage
+7. Memory Usage
+
+Commands used:
+uname -a
+hostname
+whoami
+lscpu
+df -h
+free -h
